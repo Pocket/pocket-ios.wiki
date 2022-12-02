@@ -7,3 +7,11 @@ If the access level is internal by default, then there is no need to mark it exp
 
 ![image](https://user-images.githubusercontent.com/6743397/202227213-3d67fe87-05b0-4380-9cce-4201caac4342.png)
 
+
+## Naming Keys
+We should prefix keys with the function / action they're related to. For example, the key below is utilized for search in general, so we use `Search`.
+
+```
+class SearchViewModel: ObservableObject {
+    static let recentSearchesKey = "Search.recentSearches"
+```
