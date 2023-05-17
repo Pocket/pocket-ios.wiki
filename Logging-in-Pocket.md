@@ -1,26 +1,20 @@
-We use a central [Log class](https://github.com/Pocket/pocket-ios/blob/develop/PocketKit/Sources/SharedPocketKit/Log.swift) to abstract our logging implementation detail.
-
+We use a central [Log class](https://github.com/Pocket/pocket-ios/blob/develop/PocketKit/Sources/SharedPocketKit/Log.swift) to abstract our logging implementation detail.\
 Log has a number of class functions that you can use to send events locally, to Sentry and other services while maintaining an agnostic interface in code.
 
 ### Local Logging
-You can call level-specific logging functions.
-
+You can call level-specific logging functions.\
 e.g. `Log.error(someObject, [...]`
 
-Or you can call a general logging function and pass a Log Level with it.
-
+Or you can call a general logging function and pass a Log Level with it.\
 e.g. `Log.log(someObject, level: .error, [...]`
 ### Remote Logging
-Non-error events serious enough to be logged to the backend should be captured:
-
+Non-error events serious enough to be logged to the backend should be captured:\
 e.g. `Log.capture(message: "Tried to do something without the necessary prerequisites")`
 
-Similarly we can capture errors with `Log.capture(error:[...]`
-
+Similarly we can capture errors with `Log.capture(error:[...]`\
 e.g. `Log.capture(error: someErrorObject)`
 
-We use Sentry for our remote logging service. Sentry allows us to add breadcrumbs to give context to any issues that follow.
-
+We use Sentry for our remote logging service. Sentry allows us to add breadcrumbs to give context to any issues that follow.\
 e.g. `Log.breadcrumb(category: "Some identifier that you can search in Sentry", level: .warning, message: "Something very strange happened, if we hit an error later this might be important.")`
 
 ### Log Levels
