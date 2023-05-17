@@ -3,6 +3,7 @@ We use a central [Log class](https://github.com/Pocket/pocket-ios/blob/develop/P
 Log has a number of class functions that you can use to send events locally, to Sentry and other services while maintaining an agnostic interface in code.
 
 ### Local Logging
+You can call level-specific logging functions.
 
 e.g. `Log.error(someObject, [...]`
 
