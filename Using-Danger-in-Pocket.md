@@ -24,16 +24,13 @@ func someCheck() {
 }
 ```
 
-You can make use of Swift `print()` statements while debugging. Your messages will appear in Terminal as you run Danger-swift.
-
+You can make use of Swift `print()` statements while debugging. Your messages will appear in Terminal as you run Danger-swift.\
 To echo a message in your PR pipeline use `message(“Hello World”)`.
 ### Asserts
-If something is worth highlighting for fixing but does not fail the build, you can `warn(“This needs fixing”)`
-
+If something is worth highlighting for fixing but does not fail the build, you can `warn(“This needs fixing”)`\
 If you encounter a failing state or error you can use `fail(“The reason for failing”)`
 ### The Danger Object
-You can assess the details of the current PR by accessing the Danger object.
-
+You can assess the details of the current PR by accessing the Danger object.\
 By default a Dangerfile will count the files created and modified in a PR.
 
 ```import Danger
@@ -49,15 +46,13 @@ func changedFiles() {
 }
 ```
 
-`modifiedFiles` and `createdFiles` are standard arrays of filenames and are available for all the usual operations.
-
+`modifiedFiles` and `createdFiles` are standard arrays of filenames and are available for all the usual operations.\
 `let modifiedSwiftFiles = danger.git.modifiedFiles.filter { $0.contains(".swift") }`
 ### Working with Files & Changes
 
 //Talk about Hunks
 
-Danger also allows you to read an entire file’s contents.
-
+Danger also allows you to read an entire file’s contents.\
 `danger.utils.readFile(modifiedSwiftFiles.first()!)`
 From here you can do whatever style of pattern matching you wish.
 ### Testing Your Changes
@@ -65,8 +60,7 @@ To test your changes locally you need to install Danger-Swift. You can check the
 ### Installation
 To install Danger-swift locally you can use Homebrew:
 `brew install danger/tap/danger-swift`
-Caveat: You have no control over the version installed, so this is a fast-but-brittle solution
-
+Caveat: You have no control over the version installed, so this is a fast-but-brittle solution\
 You can confirm the version installed with `brew info danger-swift`
 ### Running Locally
 When you have your changes ready you can test them locally. This is done through Terminal.
