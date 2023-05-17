@@ -1,7 +1,8 @@
 We use a central [Log class](https://github.com/Pocket/pocket-ios/blob/develop/PocketKit/Sources/SharedPocketKit/Log.swift) to abstract our logging implementation detail.
 
+Log has a number of class functions that you can use to send events locally, to Sentry and other services while maintaining an agnostic interface in code.
+
 ### Local Logging
-Log has a number of class functions that you can use to send events to Sentry and other services while maintaining an agnostic interface in code.
 
 e.g. `Log.error(someObject, [...]`
 
