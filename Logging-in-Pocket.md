@@ -13,7 +13,7 @@ Non-error events serious enough to be logged to the backend should be captured:
 
 e.g. `Log.capture(message: "Tried to do something without the necessary prerequisites")`
 
-And capturing errors with `Log.capture(error:[...]`
+Similarly we can capture errors with `Log.capture(error:[...]`
 
 e.g. `Log.capture(error: someErrorObject)`
 
