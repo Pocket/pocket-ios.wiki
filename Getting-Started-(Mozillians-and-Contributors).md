@@ -12,4 +12,3 @@ Mozillians will need to get the official values and paste them into the `secrets
 Similarly, we have a secrets file for testing.
 From the root directory in Terminal run:\
 `cp Config/secrets.xcconfig.example Config/secrets_test.xcconfig`\
-Mozillians can plug the official `groupID` in here to allow persistent storage of Pocket Items.
