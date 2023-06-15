@@ -6,7 +6,6 @@ From the root directory in Terminal run:\
 `cp Config/secrets.xcconfig.example Config/secrets.xcconfig`
 
 The app will now build, but you will be unable to log in. We are working to resolve this issue for Open source Contributors.
-Mozillians will need to get the official values and paste them into the `secrets.xcconfig` file to unlock the full functionality of the app.
 
 ## Tests
 Similarly, we have a secrets file for testing.
