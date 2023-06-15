@@ -11,4 +11,4 @@ Mozillians will need to get the official values and paste them into the `secrets
 ## Tests
 Similarly, we have a secrets file for testing.
 From the root directory in Terminal run:\
-`cp Config/secrets.xcconfig.example Config/secrets_test.xcconfig`\
+`cp Config/secrets.xcconfig.example Config/secrets_test.xcconfig`
