@@ -8,7 +8,7 @@ From the root directory in Terminal run:\
 The app will now build, but you will be unable to log in. We are working to resolve this issue for Open source Contributors.
 Mozillians will need to get the official values and paste them into the `secrets.xcconfig` file to unlock the full functionality of the app.
 
-### Tests
+## Tests
 Similarly, we have a secrets file for testing.
 From the root directory in Terminal run:\
 `cp Config/secrets.xcconfig.example Config/secrets_test.xcconfig`\
