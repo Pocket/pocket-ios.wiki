@@ -11,8 +11,6 @@ To release a version of Pocket following our 2-week cycle, you should follow eit
 
 1. Find the nightly you will promote that is already Testflight Nightlies. Correlate it's build number with Bitrise and find the respective commit and write that down. You can search by build number in the Bitrise UI. a. Alternatively trigger the nightly-internal-pipeline manually to submit a new build to Testflight from the latest on the develop branch.
 
-Note: To add translations and auto populate the what's new section, we can use https://github.com/Pocket/pocket-ios-deliver/tree/master.
-
 Once you have the build and associated commit you want to release to the Testflight audience perform the following in Git and GitHub:
 
 1. Tag the commit in git with the name `release/v0.0.0.0000` where 0.0.0 is the app version, and .0000 is the build number.
@@ -35,3 +33,5 @@ Releasing to Beta Testers:
 1. Add in the public facing release notes in TestFlight.
 1. Add the Public Beta and Mozillians Testflight Groups to the build. They will be notified once the app passes External Beta Review and receive the update. Ensure you coordinate this with the Product team.
 1. At the same time you should also submit the App for Apple review. Set the build to manual release by checking the 'Manually release this version' radio button under 'Version Release' in App Store Connect. This ensures that after our beta cycle finishes, we can immediately launch that version to the Store. a. When you release the App to the beta audience, you should at the same time release the last beta app to the store. In coordination with the product team.
+
+Note: To add translations and auto populate the what's new section, we can use https://github.com/Pocket/pocket-ios-deliver/tree/master.
