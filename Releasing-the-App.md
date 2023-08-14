@@ -36,7 +36,7 @@ Releasing to Beta Testers:
 
 Note: To add translations and auto populate the what's new section, we can use https://github.com/Pocket/pocket-ios-deliver/tree/master.
 
-# Post Release
+# Post Release [WIP]
 After the steps to release are completed, there are some steps that we should perform to maintain our project and ensure it is up to date.
 1. Bump Project Version to next version. See example [PR](https://github.com/Pocket/pocket-ios/pull/838).
 2. Update our dependencies. See example [PR](https://github.com/Pocket/pocket-ios/pull/765).
