@@ -35,3 +35,9 @@ Releasing to Beta Testers:
 1. At the same time you should also submit the App for Apple review. Set the build to manual release by checking the 'Manually release this version' radio button under 'Version Release' in App Store Connect. This ensures that after our beta cycle finishes, we can immediately launch that version to the Store. a. When you release the App to the beta audience, you should at the same time release the last beta app to the store. In coordination with the product team.
 
 Note: To add translations and auto populate the what's new section, we can use https://github.com/Pocket/pocket-ios-deliver/tree/master.
+
+# Post Release
+After the steps to release are completed, there are some steps that we should perform to maintain our project and ensure it is up to date.
+1. Bump Project Version to next version. See example [PR](https://github.com/Pocket/pocket-ios/pull/838).
+2. Update our dependencies. See example [PR](https://github.com/Pocket/pocket-ios/pull/765).
+3. Review our current feature flags and clean up any that are not needed. The general rule of thumb is that we can remove the feature flag once a feature has been released at 100% for one full release. (i.e. if we release the feature at release x.y.z, then we remove it in x.y.(z+2)). Confirm with the team as it can vary from case-to-case.
