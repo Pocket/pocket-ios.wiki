@@ -19,15 +19,17 @@ Our current logic as of Monday, August 28, 2023, is as follows:
 3. If we want a wide layout that has a 3 column grid layout, there are 2 requirements: the view's width length must be large enough (i.e. 800) and the device must be in landscape view; otherwise, the wide layout uses a 2 column grid layout.
 
 Note: original we attempted to use aspect ratio (as shown in the screenshots), but ultimately with width length was a better indicator on which layout to use
-## Landscape (iPad)
+
+## Notes from investigation
+**Landscape (iPad)**
 ![image](https://github.com/Pocket/pocket-ios/assets/6743397/9879802a-66a6-4a2e-be3b-bd4ce8202cb3)
 ![image](https://github.com/Pocket/pocket-ios/assets/6743397/e8b76715-bf3c-440e-af6e-d42b3e0c556f)
 
-## Portrait (iPad)
+**Portrait (iPad)**
 ![image](https://github.com/Pocket/pocket-ios/assets/6743397/1fa22c93-4a19-4148-9e8a-1351167c789d)
 ![image](https://github.com/Pocket/pocket-ios/assets/6743397/0fa2bea3-0acf-4970-9b86-622553c60c37)
 
-## Other Notes
+**Other**
 ![image](https://github.com/Pocket/pocket-ios/assets/6743397/25be01c4-c62c-4f15-a53b-4458263294e1)
 ![image](https://github.com/Pocket/pocket-ios/assets/6743397/fa5d0cfc-b620-407f-af7c-6c3c609188f9)
 
