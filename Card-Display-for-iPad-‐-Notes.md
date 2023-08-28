@@ -13,7 +13,7 @@ From this issue, we decided to update the card display for iPad view for both ou
 
 While it was more straightforward to create a 2 column layout in portrait mode and 3 column layout in landscape mode. The ability to view the app in Split View mode added complication. This led to some investigation in terms of whether to show a layout of cards in 1 column, 2 column or 3 column view.
 
-**Layout Guidelines**
+### Layout Guidelines
 Our current logic as of Monday, August 28, 2023, is as follows:
 1. Check whether device is using wide layout (based on device being iPad and has horizontal size class of regular).
 2. Display either the wide layout (2 / 3 column) or compact layout (1 column) depending on requirement in 1.
