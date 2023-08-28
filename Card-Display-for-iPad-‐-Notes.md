@@ -18,6 +18,7 @@ Our current logic as of Monday, August 28, 2023, is as follows:
 2. Display either the wide layout (2 / 3 column) or compact layout (1 column) depending on requirement in 1.
 3. If we want a wide layout that has a 3 column grid layout, there are 2 requirements: the view's width length must be large enough (i.e. 800) and the device must be in landscape view; otherwise, the wide layout uses a 2 column grid layout.
 
+Note: original we attempted to use aspect ratio (as shown in the screenshots), but ultimately with width length was a better indicator on which layout to use
 ## Landscape (iPad)
 ![image](https://github.com/Pocket/pocket-ios/assets/6743397/9879802a-66a6-4a2e-be3b-bd4ce8202cb3)
 ![image](https://github.com/Pocket/pocket-ios/assets/6743397/e8b76715-bf3c-440e-af6e-d42b3e0c556f)
