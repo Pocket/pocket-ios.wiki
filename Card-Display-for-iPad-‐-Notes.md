@@ -1,5 +1,5 @@
 # Card Display for iPad
-This page contains notes when working on creating the card display layout. For understanding how we are presenting the layout for our "see all" section and native collection stories, please 
+This page contains investigation notes when working on creating the card display layout. For understanding how we are presenting the layout for our "see all" section and native collection stories, please see Layout Guidelines below. All other context discusses investigation in terms of how we got to the conclusion laid out in Layout Guidelines.
 
 ## Background Context
 If users tap “See all“ from any section in Home tab (e.g. “editor’s picks”  or “our most-read collections”) - they are taken to a dedicated page for that section. Previously, the dedicated page had a single column layout for the cards. It looks fine and legible in small screens but it has big usability issues when seen in big surfaces, such as an iPad (see below). The image takes up the whole screen and it is not the best way to consume content. 
